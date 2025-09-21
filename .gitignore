@@ -1,0 +1,44 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# ---- Virtual Environment ----
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# ---- Flask & Cache ----
+instance/
+*.db
+*.sqlite3
+*.log
+
+# ---- Firebase / Credentials ----
+firebase_credentials.json
+*.key.json
+
+# ---- Node / Frontend ----
+node_modules/
+dist/
+build/
+*.lock
+
+# ---- System / Editor Files ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Jupyter (if used) ----
+.ipynb_checkpoints/
